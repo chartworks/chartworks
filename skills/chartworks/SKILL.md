@@ -45,6 +45,11 @@ Chart types:
 - timeline — Timeline. One row per event, by date/time or in order.
 - waterfall — Running total in steps: a start, the changes, subtotals and an end.
 - dumbbell — Two values per category as joined dots: before and after, plan and actual.
+- lollipop — One value per category as a dot on a thin stem from zero: a lighter bar chart.
+- bump — Rank over time: one line per name, rank 1 at the top.
+- boxplot — The spread of raw observations per category: quartile box, whiskers, outliers.
+- radar — A profile across several measures, one closed line per series around a circle.
+- rose — A column chart bent round: one wedge per category, its area by value.
 - table — Table block. Columns described in order via `encoding.columns`.
 
 <!-- chart-types:end -->
