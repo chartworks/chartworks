@@ -46,6 +46,7 @@ Chart types:
 - waterfall — Running total in steps: a start, the changes, subtotals and an end.
 - dumbbell — Two values per category as joined dots: before and after, plan and actual.
 - lollipop — One value per category as a dot on a thin stem from zero: a lighter bar chart.
+- heatmap — Cells coloured by value on a grid of two categories.
 - bump — Rank over time: one line per name, rank 1 at the top.
 - boxplot — The spread of raw observations per category: quartile box, whiskers, outliers.
 - radar — A profile across several measures, one closed line per series around a circle.
