@@ -48,6 +48,7 @@ Chart types:
 - lollipop — One value per category as a dot on a thin stem from zero: a lighter bar chart.
 - heatmap — Cells coloured by value on a grid of two categories.
 - bump — Rank over time: one line per name, rank 1 at the top.
+- slope — Change between two periods: one line per name, labelled at both ends.
 - boxplot — The spread of raw observations per category: quartile box, whiskers, outliers.
 - radar — A profile across several measures, one closed line per series around a circle.
 - rose — A column chart bent round: one wedge per category, its area by value.
