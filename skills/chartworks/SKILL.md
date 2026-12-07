@@ -39,7 +39,7 @@ Chart types:
 - area — Stacked or single-series area chart. Same wide-format tidy data as line.
 - mekko — Marimekko. Column widths reflect column totals; segments stack to 100%.
 - circle-pack — Hierarchical bubbles — leaves sized by value, optionally clustered by group.
-- scatter — Scatter plot. One row per point on two quantitative axes; add `size` for a bubble chart, `quadrants` for a 2x2.
+- scatter — Scatter plot. One row per point on two quantitative axes; add `size` for a bubble chart, `quadrants` for a 2x2, a nominal `y` for a strip plot (points in named rows).
 - pie — Pie chart. One row per slice.
 - donut — Donut chart (pie with a fixed inner radius). One row per slice.
 - timeline — Timeline. One row per event, by date/time or in order.
