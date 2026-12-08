@@ -52,6 +52,7 @@ Chart types:
 - boxplot — The spread of raw observations per category: quartile box, whiskers, outliers.
 - radar — A profile across several measures, one closed line per series around a circle.
 - rose — A column chart bent round: one wedge per category, its area by value.
+- waffle — Shares of a whole as 100 cells. One row per share.
 - table — Table block. Columns described in order via `encoding.columns`.
 
 <!-- chart-types:end -->
